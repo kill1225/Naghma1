@@ -1,0 +1,16 @@
+{
+  "name": "naghma-audio-player",
+  "version": "1.0.0",
+  "description": "Offline Local Audio Player APK",
+  "main": "www/index.html",
+  "scripts": {
+    "build": "echo 'Static web assets ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/filesystem": "^6.0.1"
+  }
+}

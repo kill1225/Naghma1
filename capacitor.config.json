@@ -1,0 +1,8 @@
+{
+  "appId": "com.offline.naghma.player",
+  "appName": "نغمة",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
